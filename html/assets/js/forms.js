@@ -14,7 +14,7 @@
         invalid.focus();
         return;
       }
-      const hotline = form.dataset.hotline || '0906.388.789';
+      const hotline = form.dataset.hotline || '0986 380 170';
       message.textContent = `Form chưa được kết nối máy chủ. Vui lòng gọi hotline ${hotline}.`;
     });
   });

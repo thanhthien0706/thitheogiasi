@@ -39,7 +39,7 @@
       const found = matches();
       found.forEach(([name, slug]) => {
         const link = document.createElement('a');
-        link.href = `${base}${slug}`;
+        link.href = `${base}${slug}.html`;
         link.textContent = name;
         list.append(link);
       });
@@ -52,7 +52,7 @@
     };
     const goToFirst = () => {
       const [first] = matches();
-      if (first) location.href = `${base}${first[1]}`;
+      if (first) location.href = `${base}${first[1]}.html`;
       else render();
     };
     input.addEventListener('input', render);

@@ -317,3 +317,13 @@ body > header { position: sticky; top: 0; z-index: 45; background: var(--c-bg); 
   .hcart > span { font-size: 12px; }
   .hcart .ic { font-size: 26px; }
 }
+
+/* ---------- Footer: liên kết hỗ trợ và chính sách ---------- */
+.footer__links li { position: relative; padding-left: 18px; }
+.footer__links li::before { content: ""; position: absolute; left: 0; top: 15px; width: 7px; height: 7px; margin-top: -3px; border-radius: 50%; background: var(--c-primary); }
+.footer__grid .footer__links a { display: inline-block; }
+.footer__copy a { display: inline-block; padding: 2px 0; text-decoration: underline; }
+@media (max-width: 991px) {
+  .footer__grid .footer__links li { padding-left: 18px; }
+  .footer__links li::before { top: 19px; }
+}

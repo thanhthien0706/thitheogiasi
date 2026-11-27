@@ -79,6 +79,7 @@
 .field--full, .contact__form .form-message { grid-column: 1 / -1; }
 .field input, .field textarea { width: 100%; padding: 10px 12px; border: 1px solid #cfcfcf; border-radius: 7px; background: #fff; font: 400 16px/1.4 'Roboto', Arial, sans-serif; }
 .field textarea { resize: vertical; }
+.field input:disabled { background: #eee; color: #555; cursor: not-allowed; }
 .contact__form .btn-primary { grid-column: 1 / -1; justify-self: start; }
 .contact__form .form-message { margin: 0; color: var(--c-heading); font-weight: 500; }
 .contact__map { min-height: 380px; overflow: hidden; border-radius: 9px; border: 1px solid var(--c-border); }
@@ -283,3 +284,9 @@
   .table-wrap:not(.table-wrap--stack) table { font-size: 13px; }
   .table-wrap:not(.table-wrap--stack) td { padding-inline: 4px; }
 }
+
+/* ---------- Trang hỗ trợ, chính sách ---------- */
+.page--article > .faq { max-width: 920px; }
+.note { margin-top: 24px; padding: 14px 18px; background: var(--c-bg-pink); border-radius: 9px; }
+.prose .note p:first-child { margin-top: 0; }
+.prose .note p:last-child { margin-bottom: 0; }

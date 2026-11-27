@@ -5,10 +5,9 @@ HTML + CSS + JavaScript thuần. Không cần build, không dùng thư viện b�
 
 ## Mở trang
 
-Link nội bộ không có `.html` (dạng `/dich-vu`, `/products/nac-vai`) nên **mở trực tiếp file bằng trình duyệt hoặc dùng `python3 -m http.server` thì bấm link sẽ lỗi**. Xem thử bằng một trong hai lệnh, chạy trong thư mục `html/`:
+Mở trực tiếp `index.html`, dùng Live Server của VS Code, hoặc chạy server tĩnh:
 
-    npx serve .
-    npx vercel dev
+    python3 -m http.server 8000
 
 ## Deploy lên Vercel
 
@@ -17,7 +16,7 @@ Thư mục đưa lên là `html/` (không cần build). `vercel.json` bật `cle
 - CLI: `cd html && npx vercel` (bản xem thử), `npx vercel --prod` (bản chính thức).
 - Qua GitHub: trong Vercel đặt Root Directory = `html`, Framework Preset = Other, không có lệnh build.
 
-Khi thêm trang mới, viết link không có `.html`; trang chủ là `./` (hoặc `../` từ `products/`).
+Trong mã, link nội bộ **giữ `.html`** để chạy được ở local. Trên Vercel, `cleanUrls` tự chuyển hướng (308) sang địa chỉ không có `.html`, ví dụ `dich-vu.html` thành `/dich-vu`.
 
 ## Cấu trúc
 
@@ -39,7 +38,7 @@ Khi thêm trang mới, viết link không có `.html`; trang chủ là `./` (ho�
         └── fonts/
 
 Giao diện mô tả trong `../AGENTS.md`. Giữ thứ tự CSS: carousel → home → pages.
-Header, menu, footer được chép vào từng trang: sửa phải sửa đủ 39 trang.
+Header, menu, footer được chép vào từng trang: sửa phải sửa đủ 46 trang.
 Các file CSS khác trong `assets/css/` thuộc giao diện cũ, hiện không trang nào nạp.
 
 Các mục bên dưới được viết cho bản chuyển đổi ban đầu; phần nói về giao diện có thể đã cũ.

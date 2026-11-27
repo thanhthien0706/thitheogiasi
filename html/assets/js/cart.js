@@ -27,7 +27,7 @@
   ].map(([slug, name, price, stock]) => ({ slug, name, price, stock }));
 
   const KEY = 'ductrong-cart';
-  const HOTLINE = '0987 654 321';
+  const HOTLINE = '0986 380 170';
   const STEP = 0.5;
 
   const bySlug = (slug) => CATALOG.find((product) => product.slug === slug);
@@ -127,7 +127,7 @@
       return el('li', { className: 'cart__line' },
         el('img', { src: `assets/images/products/${item.slug}.webp`, alt: '', width: 72, height: 72 }),
         el('div', { className: 'cart__info' },
-          el('a', { href: `products/${item.slug}`, textContent: item.name }),
+          el('a', { href: `products/${item.slug}.html`, textContent: item.name }),
           el('span', { textContent: item.price ? `${money(item.price)}/kg` : 'Giá: Liên hệ' })),
         el('div', { className: 'cart__qty' },
           control('−', `Giảm ${item.name}`, 'minus', () => setQty(item.slug, item.qty - STEP), item.qty <= STEP),
@@ -207,7 +207,7 @@
     `Tạm tính: ${totalText(items)} (chưa gồm phí giao hàng nếu có)`,
     `Người nhận: ${data.get('name').trim()}`,
     `Điện thoại: ${data.get('phone').trim()}`,
-    `Địa chỉ: ${data.get('address').trim()}`,
+    `Địa chỉ: ${data.get('address').trim()}, ${document.querySelector('#area').value}`,
     `Thanh toán: ${data.get('payment')}`,
     data.get('note').trim() ? `Ghi chú: ${data.get('note').trim()}` : '',
   ].filter(Boolean).join('\n');

@@ -12,24 +12,26 @@
 
 ## 1. Hiện trạng mã nguồn
 
-`html/` là web tĩnh HTML/CSS/JS thuần (xem `html/README.md`). **Cả 39 trang đã dùng giao diện theo thiết kế này.**
+`html/` là web tĩnh HTML/CSS/JS thuần (xem `html/README.md`). **Cả 46 trang đã dùng giao diện theo thiết kế này.**
 
 | Hạng mục | Quy ước |
 |---|---|
-| CSS | Mọi trang: `fonts.css`, `components/carousel.css`, `home.css` (biến màu, khung chung, thẻ, nút). 38 trang con nạp thêm `pages.css` |
+| CSS | Mọi trang: `fonts.css`, `components/carousel.css`, `home.css` (biến màu, khung chung, thẻ, nút). 45 trang con nạp thêm `pages.css` |
 | JS | `header.js` (gợi ý tìm kiếm), `mobile-menu.js`, `carousel.js`, `forms.js`, `cart.js` (giỏ hàng, thanh toán); trang sản phẩm thêm `lightbox.js` |
-| Khung chung | Header, menu, footer, bộ icon SVG được **chép vào từng trang** (không có bước build). Sửa khung phải sửa đủ 39 trang |
+| Khung chung | Header, menu, footer, bộ icon SVG được **chép vào từng trang** (không có bước build). Sửa khung phải sửa đủ 46 trang |
 | Menu | Mục cấp 1 giữ theo web cũ; menu con "Danh mục sản phẩm" theo `products.json` (xem 6.2). Mục đang chọn: `class="is-active" aria-current="page"` |
 | Trang chủ | Mục 1–6 theo thiết kế → Tin tức mới → Câu hỏi thường gặp → mục 7 → footer |
 | Sản phẩm | **Theo yêu cầu chủ dự án (27/11/2026)**: sản phẩm và danh mục lấy từ `html/assets/data/products.json` (21 sản phẩm, 7 danh mục, giá bán lẻ theo kg). Sản phẩm cũ đã bỏ. HTML viết sẵn, **không tự đọc JSON**: đổi JSON phải sửa cả HTML và danh sách trong `header.js` |
 | Tên website | **Chủ dự án yêu cầu (27/11/2026):** mọi trang chỉ dùng tên "Thịt Heo Đức Trọng". Đã gỡ pháp nhân, ĐKDN, ISO, email, địa chỉ, bản đồ, cam kết VAT/giao từ 10kg và ưu đãi sỉ 20kg của đơn vị cũ; đã gỡ mục Đánh giá (lời khen đơn vị cũ). Chỉ thêm lại khi có thông tin, đánh giá thật. Bản trước khi đổi: `backup/truoc-doi-ten-2026-11-27/`. **Còn lại:** 21 ảnh tin tức/bài viết in watermark tên miền, logo, số điện thoại cũ |
 | Ảnh sản phẩm | `assets/images/products/`: ảnh minh họa giấy phép CC, **không phải hàng thật**. Phải giữ ghi nguồn (`nguon-anh.html`, `CREDITS.md`). 10 ảnh có `illustrative: true` trong JSON chưa khớp hẳn sản phẩm |
 | Bài viết | Chỉ có 1 trang bài viết cục bộ: `thit-heo-pha-loc-la-gi-vi-sao-nha-hang-nen-chon-thit-pha-loc.html` (chép từ thitheogiasi.com, ảnh ở `assets/images/bai-viet/`, có `canonical` về bản gốc). **Theo yêu cầu chủ dự án, mọi thẻ bài viết đều trỏ về trang này** |
-| URL, deploy | **Chủ dự án yêu cầu (27/11/2026):** deploy Vercel từ `html/` (`vercel.json`: `cleanUrls`). Link nội bộ **không có `.html`**; trang chủ là `./` hoặc `../`. Xem thử bằng `npx serve .` hoặc `npx vercel dev`, không mở trực tiếp file. Cách deploy: `html/README.md` |
-| Hotline | `0987 654 321` |
+| URL, deploy | **Chủ dự án yêu cầu:** deploy Vercel từ `html/`, địa chỉ trên Vercel không có `.html`, local vẫn chạy bình thường (Live Server, mở trực tiếp). Cách làm: `vercel.json` bật `cleanUrls`; link trong mã **giữ `.html`** (trang chủ là `index.html`). Không bỏ `.html` khỏi link. Cách deploy: `html/README.md` |
+| Footer hỗ trợ, chính sách | **Chủ dự án yêu cầu (theo ảnh gửi):** 2 cột, 7 trang: `cau-hoi-thuong-gap`, `huong-dan-dat-hang`, `hop-tac-ban-hang`, `chinh-sach-bao-hanh`, `chinh-sach-giao-hang`, `huong-dan-mua-hang-qua-website`, `doi-tac-hop-tac-ban-hang`. "Nguồn ảnh" nằm ở dòng bản quyền (bắt buộc giữ). Đổi trả, phí giao, giá sỉ, hoa hồng **chưa có**, đang ghi "đang được cập nhật": không tự đặt ra. FAQ có ở `index`, `dich-vu` và trang riêng: sửa phải sửa đủ |
+| Hotline | `0986 380 170` |
+| Địa chỉ, giờ mở cửa | **Chủ dự án cung cấp:** "Tổ 9 Thôn An Ninh, Hiệp Thạnh, Lâm Đồng"; "5:00 - 19:00 hằng ngày". Có ở footer mọi trang và khối liên hệ (Liên hệ, Giới thiệu, Bảng giá, bài viết). Email: chưa có. `design.jpg` còn in số mẫu cũ |
 | Footer | Không chuyển pháp nhân, ĐKDN, ISO, logo Bộ Công Thương, email, mạng xã hội, bản đồ của Phước An sang thương hiệu mới |
 | Ảnh khung/trang chủ | `assets/images/home-temp/` là **ảnh tạm cắt từ `design.jpg`** (ngoại lệ của mục 8 cho bản xem trước). Phải thay trước khi đưa lên web thật |
-| Giỏ hàng, thanh toán | `gio-hang.html`, `thanh-toan.html`, `cart.js`. Giỏ lưu trong `localStorage`; bước 0,5 kg, không vượt tồn kho. `cart.js` có danh sách chép từ `products.json` (tên, giá, tồn kho): đổi JSON phải sửa cả file này. **Chưa có máy chủ nhận đơn:** trang thanh toán chỉ tạo nội dung đơn để sao chép và gọi hotline, không báo đặt hàng thành công. Phương thức: tiền mặt khi nhận, chuyển khoản QR (chủ dự án yêu cầu). Cấu hình QR ở hằng `QR` trong `cart.js`, **đang dùng dữ liệu demo** (chủ dự án yêu cầu): `qr-demo.svg` không mã hóa dữ liệu, có chữ DEMO. Trước khi đưa lên web thật phải thay bằng tài khoản thật và đặt `demo: false`, hoặc để trống 4 giá trị. Web không tự xác nhận đã nhận tiền. Chưa có cổng thanh toán, phí giao hàng |
+| Giỏ hàng, thanh toán | `gio-hang.html`, `thanh-toan.html`, `cart.js`. Giỏ lưu trong `localStorage`; bước 0,5 kg, không vượt tồn kho. `cart.js` có danh sách chép từ `products.json` (tên, giá, tồn kho): đổi JSON phải sửa cả file này. **Chưa có máy chủ nhận đơn:** trang thanh toán chỉ tạo nội dung đơn để sao chép và gọi hotline, không báo đặt hàng thành công. Phương thức: tiền mặt khi nhận, chuyển khoản QR (chủ dự án yêu cầu). Cấu hình QR ở hằng `QR` trong `cart.js`, **đang dùng dữ liệu demo** (chủ dự án yêu cầu): `qr-demo.svg` không mã hóa dữ liệu, có chữ DEMO. Trước khi đưa lên web thật phải thay bằng tài khoản thật và đặt `demo: false`, hoặc để trống 4 giá trị. Web không tự xác nhận đã nhận tiền. Chưa có cổng thanh toán, phí giao hàng. **Theo yêu cầu chủ dự án:** địa chỉ nhận hàng cố định "Tỉnh Lâm Đồng - huyện Đức Trọng" (ô `#area`, bị khóa); khách nhập số nhà, đường, thôn, xã ở ô riêng |
 | Form | Chưa có máy chủ nhận form |
 
 - Bản trước khi đổi: `backup/index-phuoc-an.html`, `backup/pages/` (ngoài thư mục website; mở trực tiếp sẽ không có CSS/ảnh).
@@ -132,7 +134,7 @@ Section 5 và 6 cùng nền trắng. Ranh giới giữa chúng là khoảng các
 Một hàng, 4 cụm, canh giữa theo chiều dọc.
 1. **Logo:** hình con heo nét viền đỏ đô, có chiếc lá xanh ở dưới; chữ "Thịt Heo / Đức Trọng" bên phải.
 2. **Ô tìm kiếm:** x 373–777 (khoảng 404 × 34px), viền xám, bo khoảng 6–8px. Placeholder: `Tìm sản phẩm: thịt ba chỉ, sườn, nạc...`. Nút kính lúp nằm trong ô, ngăn bằng đường dọc.
-3. **Hotline:** icon điện thoại đỏ; "Hotline đặt hàng" / **0987 654 321**.
+3. **Hotline:** icon điện thoại đỏ; "Hotline đặt hàng" / **0986 380 170**.
 4. **Giỏ hàng:** đường chia dọc mảnh phía trước; icon giỏ; "Giỏ hàng" / **(0)**.
 
 ### 6.2 Thanh menu
@@ -172,7 +174,7 @@ Mỗi cột: icon nét xanh lá (khoảng 40px) bên trái, 2 dòng chữ bên p
 | Khiên có dấu tích | Thịt tươi mỗi ngày | Đảm bảo chất lượng |
 | Chiếc lá | An toàn, rõ nguồn gốc | Có kiểm dịch |
 | Xe tải chạy nhanh | Giao hàng nhanh | Tại Đức Trọng và lân cận |
-| Tai nghe hỗ trợ | Hỗ trợ đặt hàng | 0987 654 321 |
+| Tai nghe hỗ trợ | Hỗ trợ đặt hàng | 0986 380 170 |
 
 ### 6.5 Danh mục sản phẩm
 > **Hiện hành:** mô tả dưới đây là theo ảnh thiết kế. Nội dung thật lấy từ `products.json` theo yêu cầu chủ dự án; trang chủ có **7 cột** (7 danh mục), 768–1179px 4 cột, ảnh phủ kín khung, **không có huy hiệu `%`** vì không còn thẻ Combo.
@@ -251,7 +253,7 @@ Cần chủ dự án duyệt trước khi coi là yêu cầu.
 - **Đã làm trên điện thoại:** bảng giá thu gọn đủ cột; bảng nhiều cột dùng `table-wrap--stack` (xếp dọc dưới 768px); trang Sản phẩm xếp thẻ danh mục 2 cột; sản phẩm liên quan 2 thẻ dưới 600px; nới vùng chạm dưới 992px; thu logo dưới 360px.
 - **Hover / focus:** nút xanh đậm hơn; nút viền chuyển nền đỏ chữ trắng; thẻ đổi viền nhẹ; focus nhìn thấy rõ.
 - **Chưa có thiết kế:** footer đầy đủ, dropdown "Sản phẩm", giỏ hàng, thanh toán, trang con, trạng thái hết hàng / đang tải / lỗi.
-- **Cần xác nhận nội dung:** số `0987 654 321` trông như số mẫu; giá và cam kết "kiểm dịch" phải được chủ dự án xác nhận trước khi đưa lên web thật.
+- **Cần xác nhận nội dung:** số hotline do chủ dự án cung cấp; giá và cam kết "kiểm dịch" phải được chủ dự án xác nhận trước khi đưa lên web thật.
 
 ## 10. Checklist đối chiếu trước khi báo xong
 
