@@ -22,7 +22,7 @@ Trong mã, link nội bộ **giữ `.html`** để chạy được ở local. Tr
 
     html/
     ├── index.html, gioi-thieu.html, san-pham.html, dich-vu.html, bang-gia.html,
-    │   tin-tuc.html, lien-he.html, nguon-anh.html, trang bài viết,
+    │   tin-tuc.html, lien-he.html, trang bài viết,
     │   gio-hang.html, thanh-toan.html
     ├── danh-muc-*.html      7 trang danh mục
     ├── products/            21 trang chi tiết
@@ -38,7 +38,7 @@ Trong mã, link nội bộ **giữ `.html`** để chạy được ở local. Tr
         └── fonts/
 
 Giao diện mô tả trong `../AGENTS.md`. Giữ thứ tự CSS: carousel → home → pages.
-Header, menu, footer được chép vào từng trang: sửa phải sửa đủ 46 trang.
+Header, menu, footer được chép vào từng trang: sửa phải sửa đủ 45 trang.
 Các file CSS khác trong `assets/css/` thuộc giao diện cũ, hiện không trang nào nạp.
 
 Các mục bên dưới được viết cho bản chuyển đổi ban đầu; phần nói về giao diện có thể đã cũ.
