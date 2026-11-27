@@ -1,0 +1,79 @@
+.tool {
+  position: fixed;
+  right: 13px;
+  border-radius: 5px;
+  width: auto;
+  z-index: 10000;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 10px 0;
+}
+
+.tool ul li {
+  background-color: #fff;
+  transition: all 0.4s;
+  width: 32px;
+  height: 32px;
+  transition: all 0.4s;
+}
+
+.tool ul {
+  padding: 15px 3px;
+  background-color: #fff;
+  box-shadow: 2px 2px 7px #ccc;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 10px;
+}
+
+.tool ul li:hover {
+  transform: scale(1.1);
+  transition: all 0.4s;
+}
+
+.bottom-contact {
+  position: fixed;
+  bottom: 0;
+  background: var(--html-bg-website);
+  width: 100%;
+  z-index: 99;
+  box-shadow: 2px 1px 9px #dedede;
+  border-top: 1px solid #eaeaea;
+}
+
+.bottom-contact ul li {
+  width: var(--width-col);
+  float: left;
+  list-style: none;
+  text-align: center;
+  font-size: 13.5px;
+  margin-left: 0px;
+  margin-bottom: 0.6rem;
+}
+
+.bottom-contact ul li img {
+  width: 35px;
+  margin-top: 0.6rem;
+  margin-bottom: 0px;
+  filter: brightness(0) invert(1);
+  -webkit-filter: brightness(0) invert(1);
+}
+
+.bottom-contact ul li span {
+  color: #fff;
+  font-size: 10px;
+}
+
+.tool-phone__animation {
+  -webkit-animation: quick-alo-circle-img-anim 1s infinite ease-in-out;
+  -moz-animation: quick-alo-circle-img-anim 1s infinite ease-in-out;
+  -ms-animation: quick-alo-circle-img-anim 1s infinite ease-in-out;
+  -o-animation: quick-alo-circle-img-anim 1s infinite ease-in-out;
+  animation: quick-alo-circle-img-anim 1s infinite ease-in-out;
+  -webkit-transform-origin: 50% 50%;
+  -moz-transform-origin: 50% 50%;
+  -ms-transform-origin: 50% 50%;
+  -o-transform-origin: 50% 50%;
+  transform-origin: 50% 50%;
+}

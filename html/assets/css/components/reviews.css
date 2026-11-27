@@ -1,0 +1,74 @@
+.templateView-four .evaluate__avatar {
+  width: 78px;
+  height: 78px;
+  border-radius: 78px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 3px solid #fff;
+  overflow: hidden;
+}
+
+.templateView-four .evaluate__content {
+  background: #fff;
+  padding: 0 15px 27.57px;
+  transition: all 0.5s;
+}
+
+.templateView-four .evaluate__name {
+  padding-top: 50px;
+  color: #323232;
+  text-align: center;
+  font-family: Roboto;
+  font-size: clamp(13px, 1.8vw, 15px);
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  transition: all 0.5s;
+  text-transform: uppercase;
+  transition: all 0.5s;
+}
+
+.templateView-four .evaluate__slogan {
+  color: #7088ff;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 208.023%;
+  transition: all 0.5s;
+}
+
+.templateView-four .evaluate__desc-item {
+  color: #656565;
+  text-align: center;
+  font-family: Roboto;
+  font-size: clamp(10px, 1.7vw, 13px);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 2;
+  height: calc(clamp(10px, 1.7vw, 13px) * 3 * 2);
+}
+
+.templateView-four .evaluate__star {
+  margin-top: 7px;
+}
+
+.templateView-four .evaluate__star svg {
+  margin-right: 3px;
+}
+
+.templateView-four .evaluate__star svg:last-child {
+  margin-right: 0;
+}
+
+.templateView-four:hover .evaluate__content {
+  box-shadow: 0 0 0 200px var(--html-bg-website) inset;
+  transition: all 0.5s;
+}
+
+.templateView-four:hover .evaluate__slogan,
+.templateView-four:hover .evaluate__desc-item,
+.templateView-four:hover .evaluate__name {
+  color: #fff;
+}

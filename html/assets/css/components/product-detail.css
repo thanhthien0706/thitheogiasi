@@ -1,0 +1,235 @@
+ol#breadcrumb {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 100%;
+  padding: 10px 0px;
+  padding-left: 10px;
+  margin-top: 0.5rem;
+  background: #f1f1f1;
+  border-left: 3px solid var(--html-bg-website);
+}
+
+.breadcumb--detail {
+  background: var(--html-bg-website);
+  border-left: 3px solid var(--html-cl-website);
+}
+
+ol#breadcrumb li {
+  padding: 0px 10px;
+  position: relative;
+}
+
+ol#breadcrumb li:first-child {
+  padding-left: 0;
+}
+
+.breadcumb--detail li {
+  padding: 0px 10px;
+  position: relative;
+}
+
+ol#breadcrumb > li > a > span {
+  color: #000;
+}
+
+ol#breadcrumb li:last-child > a > span {
+  color: #000;
+  font-family: var(--inter-medium), Arial, Helvetica, sans-serif;
+}
+
+.breadcumb--detail li:first-child {
+  padding-left: 10px !important;
+}
+
+ol#breadcrumb li + li:before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-top: 1px solid #000;
+  border-right: 1px solid #000;
+  position: absolute;
+  left: -5px;
+  top: 50%;
+  -webkit-transform: translate(0%, -50%) rotate(45deg);
+  transform: translate(0%, -50%) rotate(45deg);
+}
+
+.contact-phone {
+  width: 100%;
+  overflow: hidden;
+}
+
+.contact-phone ul {
+  display: block;
+  float: left;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.contact-phone ul li {
+  width: 49%;
+  float: left;
+  margin-right: 2%;
+  background-color: #288ad6;
+  color: #fff;
+  padding: 8px;
+  text-align: center;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.contact-phone ul li a {
+  color: #fff;
+  display: block;
+  width: 100%;
+  text-decoration: none;
+}
+
+.contact-phone ul li p:last-of-type {
+  font-size: 12px;
+  margin: 0;
+}
+
+.contact-phone ul li:last-of-type {
+  margin-right: 0;
+  background: rgba(58, 85, 159, 1);
+}
+
+.box-detail-content {
+  margin: 20px 10px 10px;
+}
+
+.box-detail > h1 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #99999945;
+  padding-bottom: 10px;
+  line-height: 1.5;
+  font-weight: normal;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+span.desc-span {
+  color: #333;
+  font-weight: normal;
+  font-family: var(--font-main), Arial, Helvetica, sans-serif;
+}
+
+.price-new-product {
+  color: #f00;
+  font-size: 20px;
+  font-weight: 500;
+  font-family: var(--font-main), Arial, Helvetica, sans-serif;
+}
+
+.box-detail > ul > li {
+  line-height: 22px;
+  padding: 10px 0px;
+  font-size: 13px;
+}
+
+.box-detail > ul > li:last-child {
+  border-bottom: thin solid transparent;
+}
+
+.wrapper-related-detail {
+  background: #f5f5f5;
+}
+
+.wrapper-related-detail__bg {
+  background: #fff;
+  padding: 20px;
+}
+
+@media (max-width:739px) {
+  #breadcrumb {
+    width: 100%;
+    overflow-y: hidden;
+    overflow-x: auto;
+  }
+
+  #breadcrumb::-webkit-scrollbar {
+    display: none;
+  }
+
+  ol#breadcrumb > li > a > span {
+    white-space: nowrap;
+  }
+
+  ol#breadcrumb > li > a > span {
+    font-size: 1.3rem;
+  }
+}
+
+.breadcumb--detail--product {
+  background: transparent;
+  border-left: 0;
+}
+
+.breadcumb--detail--product ol#breadcrumb li:first-child {
+  padding-left: 0 !important;
+}
+
+.breadcumb--detail--product ol#breadcrumb > li > a > span {
+  color: #6b6b6b;
+}
+
+.breadcumb--detail--product ol#breadcrumb li + li:before {
+  border-color: #6b6b6b;
+}
+
+.breadcumb--detail--product ol#breadcrumb li:last-child > a > span {
+  font-family: var(--inter-medium), Arial, Helvetica, sans-serif;
+}
+
+ol#breadcrumb {
+  border-left: none;
+}
+
+.wrapper-aside__productdetail-left {
+  background: #fff;
+  padding: 20px;
+}
+
+.box-description ul,
+.content ul,
+.ul-detail-list :where(ul,ol) {
+  list-style: inherit;
+  padding-inline-start: 30px;
+  margin-bottom: 10px;
+}
+
+.box-description ol li,
+.content ol li,
+.box-description ul li,
+.content ul li,
+.ul-detail-list :where(ul,ol) {
+  list-style: initial !important;
+}
+
+@media (max-width:767.5px) {
+  ol#breadcrumb {
+    padding: 0.5rem 0;
+  }
+
+  .breadcumb--detail ol#breadcrumb {
+    padding: 10px 0;
+  }
+
+  .wrapper-aside__productdetail-left {
+    background: transparent;
+    padding: 0;
+  }
+
+  .wrapper-related-detail__bg {
+    padding: 0;
+    background: transparent;
+  }
+}
+
+.box-detail-content {
+  margin: 0;
+}

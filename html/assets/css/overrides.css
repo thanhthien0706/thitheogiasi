@@ -1,0 +1,179 @@
+/* Phần viết thêm cho bản tĩnh: những trạng thái trước đây do jQuery xử lý. */
+
+/* Header dính trên đầu trang */
+.section-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+}
+
+/* Ô tìm kiếm */
+.nav-menu__formsearchheader.is-open {
+  visibility: visible;
+  opacity: 1;
+}
+
+.nav-menu__formsearchheader.is-open > input {
+  width: 100%;
+}
+
+.search-autocomplete.is-open,
+.search-autocompletes.is-open {
+  display: block;
+  position: absolute;
+  z-index: 5;
+  max-height: 50vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  line-height: 1.5;
+}
+
+.search-autocomplete.is-open {
+  top: 135px;
+  left: 50%;
+  width: min(700px, 90%);
+  height: auto;
+  transform: translateX(-50%);
+}
+
+.search-autocompletes.is-open {
+  top: 100%;
+  right: 8px;
+  left: 8px;
+  height: auto;
+}
+
+.search-autocomplete.is-open > *,
+.search-autocompletes.is-open > * {
+  display: block;
+  padding: 10px 16px;
+  color: #222;
+  font-size: 14px;
+}
+
+.search-autocomplete.is-open > a:hover,
+.search-autocompletes.is-open > a:hover {
+  background: #f2f4f9;
+}
+
+/* Nút mở menu trên màn hình nhỏ */
+.menu-toggle {
+  display: none;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+@media (max-width: 991px) {
+  .header-navbar__menu {
+    display: none;
+  }
+
+  .header-navbar__box {
+    margin-left: auto;
+    margin-right: 12px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    padding: 0 8px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    height: 2px;
+    background: var(--html-bg-website);
+  }
+}
+
+/* Lightbox ảnh sản phẩm */
+.lightbox {
+  max-width: 92vw;
+  max-height: 92vh;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+.lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.lightbox img {
+  display: block;
+  max-width: 92vw;
+  max-height: 88vh;
+}
+
+.lightbox__close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Thông báo của form */
+.form-message {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #fff6d6;
+  color: #5c4500;
+  font-size: 14px;
+}
+
+/* Giữ đúng thứ tự ưu tiên của CSS gốc sau khi tách file */
+#body_main ol#breadcrumb {
+  margin-top: 0;
+}
+
+/* Nút chia sẻ ở trang sản phẩm */
+.share-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.share-links__item {
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: #fff !important;
+  font-size: 13px;
+}
+
+.share-links__item--email {
+  background: #8a6d00;
+}
+
+.share-links__item--x {
+  background: #111;
+}
+
+.share-links__item--facebook {
+  background: #3b5998;
+}
+
+.share-links__item--telegram {
+  background: #1f7fb0;
+}

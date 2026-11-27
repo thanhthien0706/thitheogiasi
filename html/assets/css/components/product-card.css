@@ -1,0 +1,42 @@
+.text-templateProduct-1 {
+  padding: 10px 10px;
+}
+
+.templateProduct-3 {
+  max-width: 1000px;
+  width: 100%;
+  background: #fff;
+  overflow: hidden;
+  border-radius: 15px;
+  transition: all 0.5s;
+  padding: 10px;
+  border: 1px solid #e4e4e4;
+}
+
+.img-templateProduct-3 {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.text-templateProduct-3 h3 {
+  margin: 0 !important;
+}
+
+.title-templateProduct-3 {
+  color: #393939;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.3;
+  max-height: calc(13px * 1.3 * 2);
+  text-transform: capitalize;
+}
+
+.templateProduct-3:hover {
+  border-color: var(--html-bg-website);
+  box-shadow: 2px 2px 7px var(--html-bg-website);
+}
+
+.templateProduct-3:hover .title-templateProduct-3 {
+  color: var(--html-bg-website);
+}
